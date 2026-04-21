@@ -1,0 +1,7 @@
+/.cursor/
+/frontend/node_modules/
+*.log
+*.docx
+*.pdf
+.DS_Store
+Thumbs.db
